@@ -18,6 +18,8 @@
 
 Chaque projet part du même principe : aucune donnée collectée, aucun traceur, aucune publicité. Ce n'est pas un réglage, c'est l'architecture de départ.
 
+<p align="center"><img src="assets/divider.svg" alt="" width="100%" /></p>
+
 ## Présentations
 
 Pages de présentation détaillées, pensées pour les élus, les directions et le grand public.
@@ -30,6 +32,8 @@ Pages de présentation détaillées, pensées pour les élus, les directions et 
 | **Scribe** | L'accompagnement emploi gratuit et sans compte, du CV à l'entretien | [Voir la page](https://shamsetdean.github.io/scribe-presentation/) |
 | **UFindGo** | La carte collaborative des places libres, en temps réel | [Voir la page](https://shamsetdean.github.io/ufindgo-presentation/) |
 | **Fabulae** | Le réseau social des séries : Top 3, Flop 3, recommandations | [Voir la page](https://shamsetdean.github.io/fabulae-presentation/) |
+
+<p align="center"><img src="assets/divider.svg" alt="" width="100%" /></p>
 
 ## Projets
 
@@ -84,6 +88,8 @@ Pages de présentation détaillées, pensées pour les élus, les directions et 
 
 </details>
 
+<p align="center"><img src="assets/divider.svg" alt="" width="100%" /></p>
+
 ## Principes
 
 | | |
@@ -93,22 +99,13 @@ Pages de présentation détaillées, pensées pour les élus, les directions et 
 | **Hébergement libre** | GitHub Pages ou Pi local. Déploiement en un push, aucune plateforme imposée. |
 | **Forme = message** | Un site sur la maîtrise numérique doit lui-même être maîtrisé. |
 
+<p align="center"><img src="assets/divider.svg" alt="" width="100%" /></p>
+
 ## Technologies
 
-![HTML](https://img.shields.io/badge/HTML-1a1f2e?style=flat-square&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-1a1f2e?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-1a1f2e?style=flat-square&logo=javascript&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-1a1f2e?style=flat-square&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-1a1f2e?style=flat-square&logo=python&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-1a1f2e?style=flat-square&logo=supabase&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-1a1f2e?style=flat-square&logo=firebase&logoColor=white)
-![MapLibre](https://img.shields.io/badge/MapLibre-1a1f2e?style=flat-square&logo=maplibre&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-1a1f2e?style=flat-square&logo=fastapi&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-1a1f2e?style=flat-square&logo=vercel&logoColor=white)
-![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-1a1f2e?style=flat-square&logo=githubpages&logoColor=white)
-![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-1a1f2e?style=flat-square&logo=raspberrypi&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-1a1f2e?style=flat-square&logo=gnubash&logoColor=white)
-![Make](https://img.shields.io/badge/Make.com-1a1f2e?style=flat-square&logo=make&logoColor=white)
+<p align="center"><img src="assets/tech.svg" alt="Technologies : HTML, CSS, JavaScript, TypeScript, Python, Supabase, Firebase, MapLibre, FastAPI, Vercel, GitHub Pages, Raspberry Pi, Bash, Make.com" width="100%" /></p>
+
+<p align="center"><img src="assets/divider.svg" alt="" width="100%" /></p>
 
 ## Publications
 
@@ -119,10 +116,12 @@ Pages de présentation détaillées, pensées pour les élus, les directions et 
 - *Alphabet arabe pour anglophones*, guide d'apprentissage
 - *Série Mathématiques* (4 tomes) : multiplication, addition, soustraction, division
 
+<p align="center"><img src="assets/divider.svg" alt="" width="100%" /></p>
+
 ## Certifications
 
 Anthropic (×3) · Apple · Google (×3) · Twitter/X · BPJEPS
 
----
+<p align="center"><img src="assets/footer.svg" alt="Anthropotech Lab" width="100%" /></p>
 
 <p align="center"><sub>© 2026 Shams&Dean · Anthropotech Lab · Contenus sous licence <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a> · <a href="DISCLAIMER.md">Avertissement légal</a></sub></p>
