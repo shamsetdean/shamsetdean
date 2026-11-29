@@ -44,7 +44,7 @@ Pages de présentation détaillées, pensées pour les élus, les directions et 
 | Projet | Description | Stack | Statut |
 |:--|:--|:--|:--|
 | [Hum{i}An](https://shamsetdean.github.io/humiAn/) | Publication digitale indépendante : explorer, comprendre, questionner. 43+ articles. | HTML · CSS · JS | Beta |
-| [Codex](https://shamsetdean.github.io/codex/) | Bibliothèque du domaine public, 458 œuvres libres. | HTML · CSS · JS | Stable |
+| [Codex](https://shamsetdean.github.io/codex/) | Bibliothèque du domaine public, 426 œuvres libres. | HTML · CSS · JS | Stable |
 | [Fabulae](https://fabulae.vercel.app/) | Réseau social de séries, en test privé sur invitation. | PWA · TMDB · Vercel | Beta |
 | [Synapse](https://synapse-kohl-eta.vercel.app/) | Veille et agrégation d'actualités en temps réel, IA appliquée. | TypeScript · IA · Vercel | Beta |
 
