@@ -1,12 +1,16 @@
-<img src="assets/banner.jpg" alt="AnthropoTech Lab : recherche, expérimentation, publications, ouverture" width="100%">
+<div align="center">
 
-<p align="center">
-  <a href="https://shamsetdean.github.io/anthropotechlab/"><img src="https://img.shields.io/badge/Anthropotech_Lab-visiter-0b1f4d?style=flat-square" alt="Anthropotech Lab"></a>
-  <a href="https://www.linkedin.com/in/shamsguettaf/"><img src="https://img.shields.io/badge/LinkedIn-shamsguettaf-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://x.com/shamsetdean"><img src="https://img.shields.io/badge/X-shamsetdean-000000?style=flat-square&logo=x&logoColor=white" alt="X"></a>
-  <a href="https://instagram.com/shamsetdean"><img src="https://img.shields.io/badge/Instagram-shamsetdean-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram"></a>
-  <a href="https://abstracted-crush-f4e.notion.site/SHAMS-DEAN-286d3f1e5597815f9fdfc90d48445621"><img src="https://img.shields.io/badge/Notion-Portfolio-000000?style=flat-square&logo=notion&logoColor=white" alt="Notion"></a>
+<img src="assets/synapses.svg" alt="Shams &amp; Dean - Anthropotech Lab" width="100%" />
+
+<p>
+  <a href="https://shamsetdean.github.io/anthropotechlab/"><img src="https://img.shields.io/badge/Anthropotech_Lab-0f1c2e?style=flat-square" alt="Anthropotech Lab" /></a>
+  <a href="https://www.linkedin.com/in/shamsguettaf/"><img src="https://img.shields.io/badge/LinkedIn-2c5cc5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://x.com/shamsetdean"><img src="https://img.shields.io/badge/X-0f1c2e?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
+  <a href="https://instagram.com/shamsetdean"><img src="https://img.shields.io/badge/Instagram-b7791f?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://abstracted-crush-f4e.notion.site/SHAMS-DEAN-286d3f1e5597815f9fdfc90d48445621"><img src="https://img.shields.io/badge/Portfolio-43506a?style=flat-square&logo=notion&logoColor=white" alt="Portfolio Notion" /></a>
 </p>
+
+</div>
 
 ## À propos
 
