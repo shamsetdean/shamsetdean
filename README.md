@@ -74,6 +74,7 @@ Pages de présentation détaillées, pensées pour les élus, les directions et 
 | [SENTINEL](https://shamsetdean.github.io/sentinel/) | Diagnostic système local : sécurité, performance, batterie, stockage. 240+ métriques, 4 OS, aucune donnée transmise. | Python · HTML | Stable v3.28 |
 | [Talaria](https://talaria-iota.vercel.app/) | Transports en commun Île-de-France, sans compte, sans pub, sans collecte. | PWA · IDFM/PRIM · OSM · Vercel | Beta |
 | [UFindGo](https://shamsetdean.github.io/vacuum/) | Carte collaborative des places libres et lieux utiles, sans compte. | OSM · Firebase · JS | Beta |
+| [Ferrières-en-Brie](https://shamsetdean.github.io/ferrieres/) | Les bâtiments publics de la commune, sur une carte. | JS · MapTiler | Stable |
 
 </details>
 
@@ -83,8 +84,56 @@ Pages de présentation détaillées, pensées pour les élus, les directions et 
 
 | Projet | Description | Stack | Statut |
 |:--|:--|:--|:--|
+| [DNDVDL-MAP](https://shamsetdean.github.io/dndvdl/) | Gestion des baies informatiques, accès sur validation, données gardées sur l'appareil. | JS · Supabase Auth | Privé |
 | [π.stream](https://shamsetdean.github.io/pi-stream/) | Diffusion vidéo automatisée NYC vers Paris, 24h/24. | Raspberry Pi · Python | Beta |
 | [LégaleInk](https://shamsetdean.github.io/legaleink/) | Conformité RGPD aussi invisible qu'une mise à jour système. Concept e-ink. | HTML · CSS · JS | Concept |
+
+</details>
+
+## Galerie des dépôts
+
+<details>
+<summary><b>Afficher les 17 dépôts en images</b></summary>
+<br>
+
+<table>
+<tr>
+<td width="50%" align="center"><a href="https://github.com/shamsetdean/humiAn"><img src="https://repository-images.githubusercontent.com/1179853697/c008cbd6-02e5-46ce-b4c0-26aa705fd7f7" alt="Hum{i}An" width="100%" /></a><br><sub><a href="https://github.com/shamsetdean/humiAn">Hum{i}An</a></sub></td>
+<td width="50%" align="center"><a href="https://github.com/shamsetdean/codex"><img src="https://repository-images.githubusercontent.com/1205338243/c47f516b-1a7c-482d-a250-314ed47d0e98" alt="Codex" width="100%" /></a><br><sub><a href="https://github.com/shamsetdean/codex">Codex</a></sub></td>
+</tr>
+<tr>
+<td width="50%" align="center"><a href="https://github.com/shamsetdean/Fabulae"><img src="https://repository-images.githubusercontent.com/1219431667/840e1185-b6c4-4c69-9a6c-02770cd7f0c5" alt="Fabulae" width="100%" /></a><br><sub><a href="https://github.com/shamsetdean/Fabulae">Fabulae</a></sub></td>
+<td width="50%" align="center"><a href="https://github.com/shamsetdean/synapse"><img src="https://repository-images.githubusercontent.com/1319857358/1d0d6347-cb1e-46d0-9204-8f439320c72e" alt="Synapse" width="100%" /></a><br><sub><a href="https://github.com/shamsetdean/synapse">Synapse</a></sub></td>
+</tr>
+<tr>
+<td width="50%" align="center"><a href="https://github.com/shamsetdean/scribe"><img src="https://repository-images.githubusercontent.com/1203131942/af8ebcbe-90f0-4edc-8a32-8b61d6469bc9" alt="Scribe" width="100%" /></a><br><sub><a href="https://github.com/shamsetdean/scribe">Scribe</a></sub></td>
+<td width="50%" align="center"><a href="https://github.com/shamsetdean/didici"><img src="https://repository-images.githubusercontent.com/1208143347/fe1b1927-95d3-4aeb-a787-e3ad7169b3f5" alt="Didici" width="100%" /></a><br><sub><a href="https://github.com/shamsetdean/didici">Didici</a></sub></td>
+</tr>
+<tr>
+<td width="50%" align="center"><a href="https://github.com/shamsetdean/simul"><img src="https://repository-images.githubusercontent.com/1305566691/a19d11c0-e9df-44e1-ad84-98523b42ef63" alt="simul" width="100%" /></a><br><sub><a href="https://github.com/shamsetdean/simul">simul</a></sub></td>
+<td width="50%" align="center"><a href="https://github.com/shamsetdean/clavium"><img src="https://repository-images.githubusercontent.com/1312938744/9bf60f49-e645-4e51-9830-02b9b2221b81" alt="Clavium" width="100%" /></a><br><sub><a href="https://github.com/shamsetdean/clavium">Clavium</a></sub></td>
+</tr>
+<tr>
+<td width="50%" align="center"><a href="https://github.com/shamsetdean/except-r"><img src="https://repository-images.githubusercontent.com/1314698018/e90adc9c-9caf-43b3-ab8d-56f4bacdd407" alt="exceptōr" width="100%" /></a><br><sub><a href="https://github.com/shamsetdean/except-r">exceptōr</a></sub></td>
+<td width="50%" align="center"><a href="https://github.com/shamsetdean/iter"><img src="https://repository-images.githubusercontent.com/1313424517/b17a48d1-34bf-4e1b-88c5-334d5a856ab2" alt="iter" width="100%" /></a><br><sub><a href="https://github.com/shamsetdean/iter">iter</a></sub></td>
+</tr>
+<tr>
+<td width="50%" align="center"><a href="https://github.com/shamsetdean/sentinel"><img src="https://repository-images.githubusercontent.com/1194042433/284db050-4409-40ab-9715-d15241977e03" alt="SENTINEL" width="100%" /></a><br><sub><a href="https://github.com/shamsetdean/sentinel">SENTINEL</a></sub></td>
+<td width="50%" align="center"><a href="https://github.com/shamsetdean/talaria"><img src="https://repository-images.githubusercontent.com/1208669784/9783c4b7-26e5-46de-bcb9-75454c56ae28" alt="Talaria" width="100%" /></a><br><sub><a href="https://github.com/shamsetdean/talaria">Talaria</a></sub></td>
+</tr>
+<tr>
+<td width="50%" align="center"><a href="https://github.com/shamsetdean/vacuum"><img src="https://repository-images.githubusercontent.com/1215374419/82c7c02e-2e5d-41c5-8c9d-fd2d0a8a08d0" alt="UFindGo" width="100%" /></a><br><sub><a href="https://github.com/shamsetdean/vacuum">UFindGo</a></sub></td>
+<td width="50%" align="center"><a href="https://github.com/shamsetdean/ferrieres"><img src="https://repository-images.githubusercontent.com/1237541153/27578a9a-83e3-4b25-ba5a-a4dd35575694" alt="Ferrières-en-Brie" width="100%" /></a><br><sub><a href="https://github.com/shamsetdean/ferrieres">Ferrières-en-Brie</a></sub></td>
+</tr>
+<tr>
+<td width="50%" align="center"><a href="https://github.com/shamsetdean/dndvdl"><img src="https://repository-images.githubusercontent.com/1312546942/eb951c9e-1793-48b3-b57b-aee53ffad9c3" alt="DNDVDL-MAP" width="100%" /></a><br><sub><a href="https://github.com/shamsetdean/dndvdl">DNDVDL-MAP</a></sub></td>
+<td width="50%" align="center"><a href="https://github.com/shamsetdean/pi-stream"><img src="https://repository-images.githubusercontent.com/1194306161/d22358ec-9272-4600-9b59-ce051d03969c" alt="π.stream" width="100%" /></a><br><sub><a href="https://github.com/shamsetdean/pi-stream">π.stream</a></sub></td>
+</tr>
+<tr>
+<td width="50%" align="center"><a href="https://github.com/shamsetdean/legaleink"><img src="https://repository-images.githubusercontent.com/1194416293/c431dc29-eba1-4527-91e4-0bc9a344bd34" alt="LégaleInk" width="100%" /></a><br><sub><a href="https://github.com/shamsetdean/legaleink">LégaleInk</a></sub></td>
+<td width="50%"></td>
+</tr>
+</table>
 
 </details>
 
