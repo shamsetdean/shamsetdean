@@ -49,6 +49,7 @@ Pages de présentation détaillées, pensées pour les élus, les directions et 
 | [Synapse](https://synapse-kohl-eta.vercel.app/) | Veille et agrégation d'actualités en temps réel, IA appliquée. | TypeScript · IA · Vercel | Beta |
 | [RGPD & collectivités](https://shamsetdean.github.io/rgpd/) | Guide animé sur le RGPD et le DPO dans les collectivités territoriales, sourcé sur Légifrance. | HTML · CSS · JS | Actif |
 | [Communication électorale](https://shamsetdean.github.io/communication-electorale/) | Guide animé sur ce qu'une collectivité peut publier ou non avant une élection, sourcé sur le Code électoral. | HTML · CSS · JS | Actif |
+| [Droit à l'image](https://shamsetdean.github.io/droit-image/) | Guide animé : photographier et publier des habitants, des agents ou des enfants, ce qu'il faut demander et à qui. | HTML · CSS · JS | Actif |
 
 </details>
 
@@ -95,7 +96,7 @@ Pages de présentation détaillées, pensées pour les élus, les directions et 
 ## Galerie des dépôts
 
 <details>
-<summary><b>Afficher les 19 dépôts en images</b></summary>
+<summary><b>Afficher les 20 dépôts en images</b></summary>
 <br>
 
 <table>
@@ -137,7 +138,7 @@ Pages de présentation détaillées, pensées pour les élus, les directions et 
 </tr>
 <tr>
 <td width="50%" align="center"><a href="https://github.com/shamsetdean/communication-electorale"><img src="https://raw.githubusercontent.com/shamsetdean/communication-electorale/main/og-image.png" alt="Communication électorale" width="100%" /></a><br><sub><a href="https://github.com/shamsetdean/communication-electorale">Communication électorale</a></sub></td>
-<td width="50%"></td>
+<td width="50%" align="center"><a href="https://github.com/shamsetdean/droit-image"><img src="https://raw.githubusercontent.com/shamsetdean/droit-image/main/og-image.png" alt="Droit à l'image" width="100%" /></a><br><sub><a href="https://github.com/shamsetdean/droit-image">Droit à l'image</a></sub></td>
 </tr>
 </table>
 
