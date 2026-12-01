@@ -47,6 +47,7 @@ Pages de présentation détaillées, pensées pour les élus, les directions et 
 | [Codex](https://shamsetdean.github.io/codex/) | Bibliothèque du domaine public, 426 œuvres libres. | HTML · CSS · JS | Stable |
 | [Fabulae](https://fabulae.vercel.app/) | Réseau social de séries, en test privé sur invitation. | PWA · TMDB · Vercel | Beta |
 | [Synapse](https://synapse-kohl-eta.vercel.app/) | Veille et agrégation d'actualités en temps réel, IA appliquée. | TypeScript · IA · Vercel | Beta |
+| [RGPD & collectivités](https://shamsetdean.github.io/rgpd/) | Guide animé sur le RGPD et le DPO dans les collectivités territoriales, sourcé sur Légifrance. | HTML · CSS · JS | Actif |
 
 </details>
 
@@ -93,7 +94,7 @@ Pages de présentation détaillées, pensées pour les élus, les directions et 
 ## Galerie des dépôts
 
 <details>
-<summary><b>Afficher les 17 dépôts en images</b></summary>
+<summary><b>Afficher les 18 dépôts en images</b></summary>
 <br>
 
 <table>
@@ -131,7 +132,7 @@ Pages de présentation détaillées, pensées pour les élus, les directions et 
 </tr>
 <tr>
 <td width="50%" align="center"><a href="https://github.com/shamsetdean/legaleink"><img src="https://repository-images.githubusercontent.com/1194416293/c431dc29-eba1-4527-91e4-0bc9a344bd34" alt="LégaleInk" width="100%" /></a><br><sub><a href="https://github.com/shamsetdean/legaleink">LégaleInk</a></sub></td>
-<td width="50%"></td>
+<td width="50%" align="center"><a href="https://github.com/shamsetdean/rgpd"><img src="https://raw.githubusercontent.com/shamsetdean/rgpd/main/og-image.png" alt="RGPD et collectivités" width="100%" /></a><br><sub><a href="https://github.com/shamsetdean/rgpd">RGPD &amp; collectivités</a></sub></td>
 </tr>
 </table>
 
