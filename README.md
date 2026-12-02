@@ -55,6 +55,7 @@ Pages de présentation détaillées, pensées pour les élus, les directions et 
 | [Réseaux sociaux](https://shamsetdean.github.io/reseaux-sociaux/) | Guide animé des réseaux sociaux des collectivités : comptes officiels, modération, opposition, droit de réponse, agents, d'après Légifrance et le Conseil d'État. | HTML · CSS · JS | Actif |
 | [IA collectivités](https://shamsetdean.github.io/ia-collectivites/) | Guide animé de l'IA dans les collectivités : règlement européen, transparence, algorithmes publics, bons usages, d'après EUR-Lex, Légifrance et la DINUM. | HTML · CSS · JS | Actif |
 | [Numérique responsable](https://shamsetdean.github.io/numerique-responsable/) | Guide animé du numérique responsable dans les collectivités : loi REEN, stratégie, achats issus du réemploi, matériel réformé, écoconception. | HTML · CSS · JS | Actif |
+| [Télétravail](https://shamsetdean.github.io/teletravail/) | Guide animé du télétravail et de la déconnexion des agents publics : jours autorisés, demande, refus, forfait, d'après le CGFP et service-public.fr. | HTML · CSS · JS | Actif |
 
 </details>
 
@@ -101,7 +102,7 @@ Pages de présentation détaillées, pensées pour les élus, les directions et 
 ## Galerie des dépôts
 
 <details>
-<summary><b>Afficher les 25 dépôts en images</b></summary>
+<summary><b>Afficher les 26 dépôts en images</b></summary>
 <br>
 
 <table>
@@ -155,7 +156,7 @@ Pages de présentation détaillées, pensées pour les élus, les directions et 
 </tr>
 <tr>
 <td width="50%" align="center"><a href="https://github.com/shamsetdean/numerique-responsable"><img src="https://raw.githubusercontent.com/shamsetdean/numerique-responsable/main/og-image.png" alt="Numérique responsable" width="100%" /></a><br><sub><a href="https://github.com/shamsetdean/numerique-responsable">Numérique responsable</a></sub></td>
-<td width="50%"></td>
+<td width="50%" align="center"><a href="https://github.com/shamsetdean/teletravail"><img src="https://raw.githubusercontent.com/shamsetdean/teletravail/main/og-image.png" alt="Télétravail" width="100%" /></a><br><sub><a href="https://github.com/shamsetdean/teletravail">Télétravail</a></sub></td>
 </tr>
 </table>
 
