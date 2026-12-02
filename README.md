@@ -53,6 +53,7 @@ Pages de présentation détaillées, pensées pour les élus, les directions et 
 | [Cybersécurité](https://shamsetdean.github.io/cybersecurite/) | Guide animé des bons réflexes cyber pour les agents : mots de passe, hameçonnage, rançongiciel, d'après Cybermalveillance.gouv.fr et l'ANSSI. | HTML · CSS · JS | Actif |
 | [Open data](https://shamsetdean.github.io/open-data/) | Guide animé de l'open data pour les collectivités : obligations du CRPA, données personnelles, licences, d'après Légifrance, la CADA et la CNIL. | HTML · CSS · JS | Actif |
 | [Réseaux sociaux](https://shamsetdean.github.io/reseaux-sociaux/) | Guide animé des réseaux sociaux des collectivités : comptes officiels, modération, opposition, droit de réponse, agents, d'après Légifrance et le Conseil d'État. | HTML · CSS · JS | Actif |
+| [IA collectivités](https://shamsetdean.github.io/ia-collectivites/) | Guide animé de l'IA dans les collectivités : règlement européen, transparence, algorithmes publics, bons usages, d'après EUR-Lex, Légifrance et la DINUM. | HTML · CSS · JS | Actif |
 
 </details>
 
@@ -99,7 +100,7 @@ Pages de présentation détaillées, pensées pour les élus, les directions et 
 ## Galerie des dépôts
 
 <details>
-<summary><b>Afficher les 23 dépôts en images</b></summary>
+<summary><b>Afficher les 24 dépôts en images</b></summary>
 <br>
 
 <table>
@@ -149,7 +150,7 @@ Pages de présentation détaillées, pensées pour les élus, les directions et 
 </tr>
 <tr>
 <td width="50%" align="center"><a href="https://github.com/shamsetdean/reseaux-sociaux"><img src="https://raw.githubusercontent.com/shamsetdean/reseaux-sociaux/main/og-image.png" alt="Réseaux sociaux" width="100%" /></a><br><sub><a href="https://github.com/shamsetdean/reseaux-sociaux">Réseaux sociaux</a></sub></td>
-<td width="50%"></td>
+<td width="50%" align="center"><a href="https://github.com/shamsetdean/ia-collectivites"><img src="https://raw.githubusercontent.com/shamsetdean/ia-collectivites/main/og-image.png" alt="IA collectivités" width="100%" /></a><br><sub><a href="https://github.com/shamsetdean/ia-collectivites">IA collectivités</a></sub></td>
 </tr>
 </table>
 
