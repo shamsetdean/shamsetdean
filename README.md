@@ -56,7 +56,7 @@ Pages de présentation détaillées, pensées pour les élus, les directions et 
 | [IA collectivités](https://shamsetdean.github.io/ia-collectivites/) | Guide animé de l'IA dans les collectivités : règlement européen, transparence, algorithmes publics, bons usages, d'après EUR-Lex, Légifrance et la DINUM. | HTML · CSS · JS | Actif |
 | [Numérique responsable](https://shamsetdean.github.io/numerique-responsable/) | Guide animé du numérique responsable dans les collectivités : loi REEN, stratégie, achats issus du réemploi, matériel réformé, écoconception. | HTML · CSS · JS | Actif |
 | [Télétravail](https://shamsetdean.github.io/teletravail/) | Guide animé du télétravail et de la déconnexion des agents publics : jours autorisés, demande, refus, forfait, d'après le CGFP et service-public.fr. | HTML · CSS · JS | Actif |
-| [Droit d'auteur](https://shamsetdean.github.io/droit-auteur/) | Guide animé du droit d'auteur dans la communication des collectivités : photos, musiques, créations d'agents, commandes, d'après le code de la propriété intellectuelle. | HTML · CSS · JS | Actif |
+| [Élus & agents](https://shamsetdean.github.io/elus-agents/) | Guide animé pour les élus locaux : ce qu'ils peuvent faire, ou non, vis-à-vis des agents (délégations, cabinet, DGS, discipline, campagne, déontologie), d'après le CGCT et le CGFP. | HTML · CSS · JS | Actif |
 
 </details>
 
@@ -160,7 +160,7 @@ Pages de présentation détaillées, pensées pour les élus, les directions et 
 <td width="50%" align="center"><a href="https://github.com/shamsetdean/teletravail"><img src="https://raw.githubusercontent.com/shamsetdean/teletravail/main/og-image.png" alt="Télétravail" width="100%" /></a><br><sub><a href="https://github.com/shamsetdean/teletravail">Télétravail</a></sub></td>
 </tr>
 <tr>
-<td width="50%" align="center"><a href="https://github.com/shamsetdean/droit-auteur"><img src="https://raw.githubusercontent.com/shamsetdean/droit-auteur/main/og-image.png" alt="Droit d'auteur" width="100%" /></a><br><sub><a href="https://github.com/shamsetdean/droit-auteur">Droit d'auteur</a></sub></td>
+<td width="50%" align="center"><a href="https://github.com/shamsetdean/elus-agents"><img src="https://raw.githubusercontent.com/shamsetdean/elus-agents/main/og-image.png" alt="Élus et agents" width="100%" /></a><br><sub><a href="https://github.com/shamsetdean/elus-agents">Élus &amp; agents</a></sub></td>
 <td width="50%"></td>
 </tr>
 </table>
