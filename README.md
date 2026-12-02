@@ -57,6 +57,7 @@ Pages de présentation détaillées, pensées pour les élus, les directions et 
 | [Numérique responsable](https://shamsetdean.github.io/numerique-responsable/) | Guide animé du numérique responsable dans les collectivités : loi REEN, stratégie, achats issus du réemploi, matériel réformé, écoconception. | HTML · CSS · JS | Actif |
 | [Télétravail](https://shamsetdean.github.io/teletravail/) | Guide animé du télétravail et de la déconnexion des agents publics : jours autorisés, demande, refus, forfait, d'après le CGFP et service-public.fr. | HTML · CSS · JS | Actif |
 | [Élus & agents](https://shamsetdean.github.io/elus-agents/) | Guide animé pour les élus locaux : ce qu'ils peuvent faire, ou non, vis-à-vis des agents (délégations, cabinet, DGS, discipline, campagne, déontologie), d'après le CGCT et le CGFP. | HTML · CSS · JS | Actif |
+| [Outils RH](https://shamsetdean.github.io/outils-rh/) | Boîte à outils RH gratuite pour les collectivités : feuille d'heures, congés, CET, traitement brut, avancement, entretien professionnel, frais de déplacement, sans compte ni traceur, d'après service-public.fr et Légifrance. | HTML · CSS · JS | Beta |
 
 </details>
 
@@ -161,7 +162,7 @@ Pages de présentation détaillées, pensées pour les élus, les directions et 
 </tr>
 <tr>
 <td width="50%" align="center"><a href="https://github.com/shamsetdean/elus-agents"><img src="https://raw.githubusercontent.com/shamsetdean/elus-agents/main/og-image.png" alt="Élus et agents" width="100%" /></a><br><sub><a href="https://github.com/shamsetdean/elus-agents">Élus &amp; agents</a></sub></td>
-<td width="50%"></td>
+<td width="50%" align="center"><a href="https://github.com/shamsetdean/outils-rh"><img src="https://raw.githubusercontent.com/shamsetdean/outils-rh/main/og-image.png" alt="Outils RH" width="100%" /></a><br><sub><a href="https://github.com/shamsetdean/outils-rh">Outils RH</a></sub></td>
 </tr>
 </table>
 
