@@ -60,6 +60,7 @@ Pages de présentation détaillées, pensées pour les élus, les directions et 
 | [Outils RH](https://shamsetdean.github.io/outils-rh/) | Boîte à outils RH gratuite pour les collectivités : feuille d'heures, congés, CET, traitement brut, avancement, entretien professionnel, frais de déplacement, sans compte ni traceur, d'après service-public.fr et Légifrance. | HTML · CSS · JS | Beta |
 | [Droit d'auteur](https://shamsetdean.github.io/droit-auteur/) | Guide animé du droit d'auteur dans la communication des collectivités : photos, musiques, créations d'agents, commandes, d'après le code de la propriété intellectuelle. | HTML · CSS · JS | Actif |
 | [Inclusion numérique](https://shamsetdean.github.io/inclusion-numerique/) | Guide animé de l'inclusion numérique dans les collectivités : illectronisme, droits des usagers, France services, Aidants Connect, d'après l'Insee et le Conseil d'État. | HTML · CSS · JS | Actif |
+| [Communication de crise](https://shamsetdean.github.io/communication-crise/) | Guide animé de la communication de crise dans les collectivités : direction des opérations de secours, PCS, DICRIM, alerte, cyberattaque, avec un générateur de premier message. | HTML · CSS · JS | Actif |
 
 </details>
 
@@ -106,7 +107,7 @@ Pages de présentation détaillées, pensées pour les élus, les directions et 
 ## Galerie des dépôts
 
 <details>
-<summary><b>Afficher les 30 dépôts en images</b></summary>
+<summary><b>Afficher les 31 dépôts en images</b></summary>
 <br>
 
 <table>
@@ -169,6 +170,10 @@ Pages de présentation détaillées, pensées pour les élus, les directions et 
 <tr>
 <td width="50%" align="center"><a href="https://github.com/shamsetdean/droit-auteur"><img src="https://raw.githubusercontent.com/shamsetdean/droit-auteur/main/og-image.png" alt="Droit d'auteur" width="100%" /></a><br><sub><a href="https://github.com/shamsetdean/droit-auteur">Droit d'auteur</a></sub></td>
 <td width="50%" align="center"><a href="https://github.com/shamsetdean/inclusion-numerique"><img src="https://raw.githubusercontent.com/shamsetdean/inclusion-numerique/main/og-image.png" alt="Inclusion numérique" width="100%" /></a><br><sub><a href="https://github.com/shamsetdean/inclusion-numerique">Inclusion numérique</a></sub></td>
+</tr>
+<tr>
+<td width="50%" align="center"><a href="https://github.com/shamsetdean/communication-crise"><img src="https://raw.githubusercontent.com/shamsetdean/communication-crise/main/og-image.png" alt="Communication de crise" width="100%" /></a><br><sub><a href="https://github.com/shamsetdean/communication-crise">Communication de crise</a></sub></td>
+<td width="50%"></td>
 </tr>
 </table>
 
