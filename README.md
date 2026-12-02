@@ -51,6 +51,7 @@ Pages de présentation détaillées, pensées pour les élus, les directions et 
 | [Communication électorale](https://shamsetdean.github.io/communication-electorale/) | Guide animé sur ce qu'une collectivité peut publier ou non avant une élection, sourcé sur le Code électoral. | HTML · CSS · JS | Actif |
 | [Droit à l'image](https://shamsetdean.github.io/droit-image/) | Guide animé : photographier et publier des habitants, des agents ou des enfants, ce qu'il faut demander et à qui. | HTML · CSS · JS | Actif |
 | [Cybersécurité](https://shamsetdean.github.io/cybersecurite/) | Guide animé des bons réflexes cyber pour les agents : mots de passe, hameçonnage, rançongiciel, d'après Cybermalveillance.gouv.fr et l'ANSSI. | HTML · CSS · JS | Actif |
+| [Open data](https://shamsetdean.github.io/open-data/) | Guide animé de l'open data pour les collectivités : obligations du CRPA, données personnelles, licences, d'après Légifrance, la CADA et la CNIL. | HTML · CSS · JS | Actif |
 
 </details>
 
@@ -97,7 +98,7 @@ Pages de présentation détaillées, pensées pour les élus, les directions et 
 ## Galerie des dépôts
 
 <details>
-<summary><b>Afficher les 21 dépôts en images</b></summary>
+<summary><b>Afficher les 22 dépôts en images</b></summary>
 <br>
 
 <table>
@@ -143,7 +144,7 @@ Pages de présentation détaillées, pensées pour les élus, les directions et 
 </tr>
 <tr>
 <td width="50%" align="center"><a href="https://github.com/shamsetdean/cybersecurite"><img src="https://raw.githubusercontent.com/shamsetdean/cybersecurite/main/og-image.png" alt="Cybersécurité" width="100%" /></a><br><sub><a href="https://github.com/shamsetdean/cybersecurite">Cybersécurité</a></sub></td>
-<td width="50%"></td>
+<td width="50%" align="center"><a href="https://github.com/shamsetdean/open-data"><img src="https://raw.githubusercontent.com/shamsetdean/open-data/main/og-image.png" alt="Open data" width="100%" /></a><br><sub><a href="https://github.com/shamsetdean/open-data">Open data</a></sub></td>
 </tr>
 </table>
 
