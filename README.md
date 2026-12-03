@@ -62,6 +62,7 @@ Pages de présentation détaillées, pensées pour les élus, les directions et 
 | [Inclusion numérique](https://shamsetdean.github.io/inclusion-numerique/) | Guide animé de l'inclusion numérique dans les collectivités : illectronisme, droits des usagers, France services, Aidants Connect, d'après l'Insee et le Conseil d'État. | HTML · CSS · JS | Actif |
 | [Communication de crise](https://shamsetdean.github.io/communication-crise/) | Guide animé de la communication de crise dans les collectivités : direction des opérations de secours, PCS, DICRIM, alerte, cyberattaque, avec un générateur de premier message. | HTML · CSS · JS | Actif |
 | [Cloud et souveraineté](https://shamsetdean.github.io/cloud-souverainete/) | Guide animé : SecNumCloud, loi SREN, transferts hors UE, archives et données de santé dans le cloud | HTML · CSS · JS | Actif |
+| [Les guides animés](https://shamsetdean.github.io/guides-collectivites/) | Site vitrine qui réunit les 14 guides animés pour les collectivités, chacun avec la liste de ses sources. | HTML · CSS · JS | Actif |
 
 </details>
 
@@ -108,7 +109,7 @@ Pages de présentation détaillées, pensées pour les élus, les directions et 
 ## Galerie des dépôts
 
 <details>
-<summary><b>Afficher les 32 dépôts en images</b></summary>
+<summary><b>Afficher les 33 dépôts en images</b></summary>
 <br>
 
 <table>
@@ -175,6 +176,10 @@ Pages de présentation détaillées, pensées pour les élus, les directions et 
 <tr>
 <td width="50%" align="center"><a href="https://github.com/shamsetdean/communication-crise"><img src="https://raw.githubusercontent.com/shamsetdean/communication-crise/main/og-image.png" alt="Communication de crise" width="100%" /></a><br><sub><a href="https://github.com/shamsetdean/communication-crise">Communication de crise</a></sub></td>
 <td width="50%" align="center"><a href="https://github.com/shamsetdean/cloud-souverainete"><img src="https://raw.githubusercontent.com/shamsetdean/cloud-souverainete/main/og-image.png" alt="Cloud et souveraineté" width="100%" /></a><br><sub><a href="https://github.com/shamsetdean/cloud-souverainete">Cloud et souveraineté</a></sub></td>
+</tr>
+<tr>
+<td width="50%" align="center"><a href="https://github.com/shamsetdean/guides-collectivites"><img src="https://raw.githubusercontent.com/shamsetdean/guides-collectivites/main/og-image.png" alt="Les guides animés" width="100%" /></a><br><sub><a href="https://github.com/shamsetdean/guides-collectivites">Les guides animés</a></sub></td>
+<td width="50%"></td>
 </tr>
 </table>
 
