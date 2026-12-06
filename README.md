@@ -208,7 +208,7 @@ Pages de présentation détaillées, pensées pour les élus, les directions et 
 
 24 livres publiés sur Apple Books, dont :
 
-- *Un voyage en noir et blanc*, collection photographique (architecture et voyage)
+- [*Un voyage en noir et blanc*](https://books.apple.com/fr/book-series/a-trip-in-black-and-white/id1510401361), collection photographique (architecture et voyage)
 - *Couleurs et Formes*, livre éducatif illustré
 - *Alphabet arabe pour anglophones*, guide d'apprentissage
 - *Série Mathématiques* (4 tomes) : multiplication, addition, soustraction, division
