@@ -206,12 +206,7 @@ Pages de présentation détaillées, pensées pour les élus, les directions et 
 
 ## Publications
 
-24 livres publiés sur Apple Books, dont :
-
-- [*Un voyage en noir et blanc*](https://books.apple.com/fr/book-series/a-trip-in-black-and-white/id1510401361), collection photographique (architecture et voyage)
-- *Couleurs et Formes*, livre éducatif illustré
-- *Alphabet arabe pour anglophones*, guide d'apprentissage
-- *Série Mathématiques* (4 tomes) : multiplication, addition, soustraction, division
+24 livres publiés sur Apple Books : la série photographique [*Un voyage en noir et blanc*](https://books.apple.com/fr/book-series/a-trip-in-black-and-white/id1510401361) (*A trip in black and white*), architecture et voyage. Un livre par ville, en France, en Italie, au Royaume-Uni, au Maroc, à Cuba, en Algérie, aux États-Unis et en Espagne.
 
 <p align="center"><img src="assets/divider.svg" alt="" width="100%" /></p>
 
