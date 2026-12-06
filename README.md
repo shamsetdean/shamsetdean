@@ -7,6 +7,7 @@
   <a href="https://www.linkedin.com/in/shamsguettaf/"><img src="https://img.shields.io/badge/LinkedIn-2c5cc5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://x.com/shamsetdean"><img src="https://img.shields.io/badge/X-0f1c2e?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
   <a href="https://instagram.com/shamsetdean"><img src="https://img.shields.io/badge/Instagram-b7791f?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://books.apple.com/fr/book-series/a-trip-in-black-and-white/id1510401361"><img src="https://img.shields.io/badge/Apple_Books-0f1c2e?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxwYXRoIGQ9Ik0xMiA3djE0Ii8%2BPHBhdGggZD0iTTMgMThhMSAxIDAgMCAxLTEtMVY0YTEgMSAwIDAgMSAxLTFoNWE0IDQgMCAwIDEgNCA0IDQgNCAwIDAgMSA0LTRoNWExIDEgMCAwIDEgMSAxdjEzYTEgMSAwIDAgMS0xIDFoLTZhMyAzIDAgMCAwLTMgMyAzIDMgMCAwIDAtMy0zeiIvPjwvc3ZnPg%3D%3D" alt="Apple Books" /></a>
   <a href="https://abstracted-crush-f4e.notion.site/SHAMS-DEAN-286d3f1e5597815f9fdfc90d48445621"><img src="https://img.shields.io/badge/Portfolio-43506a?style=flat-square&logo=notion&logoColor=white" alt="Portfolio Notion" /></a>
 </p>
 
