@@ -16,7 +16,7 @@
 
 26 ans de communication dans la fonction publique territoriale. J'imagine, je conçois et je publie des outils numériques utiles, sobres et respectueux de leurs utilisateurs, sous le nom **Anthropotech Lab**.
 
-Chaque projet part du même principe : aucune donnée collectée, aucun traceur, aucune publicité. Ce n'est pas un réglage, c'est l'architecture de départ.
+Chaque projet part du même principe : ne collecter que ce dont il ne peut pas se passer, aucun traceur, aucune publicité. Ce n'est pas un réglage, c'est l'architecture de départ. Les projets qui stockent des données le signalent, voir la rubrique Principes.
 
 <p align="center"><img src="assets/divider.svg" alt="" width="100%" /></p>
 
@@ -191,9 +191,9 @@ Pages de présentation détaillées, pensées pour les élus, les directions et 
 
 | | |
 |:--|:--|
-| **Souveraineté** | Aucun projet ne collecte ni ne transmet de données personnelles. |
+| **Collecte minimale** | La plupart des outils fonctionnent sans compte et sans stockage. Exceptions signalées : Supabase (Clavium, Fabulae, exceptōr, iter, comptes DNDVDL-MAP), Firebase (signalements UFindGo). Synapse et exceptōr font appel à un traitement par IA. |
 | **Maîtrise** | HTML, CSS, Python, Raspberry Pi : chaque outil est compris en totalité par son auteur. |
-| **Hébergement libre** | GitHub Pages ou Pi local. Déploiement en un push, aucune plateforme imposée. |
+| **Hébergement libre** | GitHub Pages, Vercel ou Pi local. Déploiement en un push. |
 | **Forme = message** | Un site sur la maîtrise numérique doit lui-même être maîtrisé. |
 
 <p align="center"><img src="assets/divider.svg" alt="" width="100%" /></p>
